@@ -1,0 +1,15 @@
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# Dataset
+data/
+dataset/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
